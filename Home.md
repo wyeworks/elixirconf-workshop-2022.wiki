@@ -4,6 +4,7 @@ En este workshop vamos a construir una aplicación sencilla para predecir como v
 
 ## Lista de pasos
 
+0.  [Setup inicial](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/0.-Setup-inicial)
 1.  [Introducción a Live View](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/1.-Introduccion-a-liveview) 
 2.  [Setup del proyecto](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/2.-Setup-del-proyecto)
 3.  [Creación de la liveview](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/3.-Creacion-de-la-liveview)
