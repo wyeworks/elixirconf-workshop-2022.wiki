@@ -13,6 +13,4 @@ En este workshop vamos a construir una aplicación sencilla para predecir como v
 7.  [Lógica de handle event](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/7.-Logica-handle-event)
 8.  [Tabla de posiciones](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/8.-Tabla-de-posiciones)
 
-[Bonus Track](https://github.com/wyeworks/elixirconf-workshop-2022/wiki/Bonus-track)
-
 ¡¡¡Comencemos!!!
